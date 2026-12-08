@@ -148,3 +148,5 @@ stop once per cook when the cooker reports its timer done.
 
 Connects now if needed (at most every 30 s, not during a 429 pause) and says
 how many devices Anova lists.
+
+Anova and its logo are trademarks of Anova Applied Electronics, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Anova Applied Electronics, Inc.

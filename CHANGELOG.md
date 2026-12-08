@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of Anova (with its trademark notice)
+
 ## [0.1.1] - 2026-11-19
 
 ### Added

@@ -18,6 +18,7 @@ Handoff document: what is done, what was decided, what comes next.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo or brand clause in https://anovaculinary.com/pages/terms; logo from the site header https://anovaculinary.com/cdn/shop/t/309/assets/anova-logo.svg
 - Version 0.1.0 set by hand (package.json, lock, manifest, `docker_image`).
 - No `keywords` in the manifest; category `appliances`; no `countries`
   (Anova sells worldwide); `gladys_version >=5.1.0` (scene actions, dynamic

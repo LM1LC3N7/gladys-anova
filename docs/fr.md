@@ -153,3 +153,5 @@ indique sa minuterie finie.
 
 Se connecte tout de suite si besoin (au plus toutes les 30 s, pas pendant une
 pause 429) et indique combien d'appareils Anova liste.
+
+Anova et son logo sont des marques de Anova Applied Electronics, Inc. Cette intégration est non officielle, sans lien avec Anova Applied Electronics, Inc ni approuvée par Anova Applied Electronics, Inc.

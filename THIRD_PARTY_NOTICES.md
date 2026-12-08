@@ -69,3 +69,5 @@ used here, no code nor text of either project.
 
 The `ws` package (MIT, <https://github.com/websockets/ws>) is a runtime
 dependency, installed from npm with its own license.
+
+Anova and its logo are trademarks of Anova Applied Electronics, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Anova Applied Electronics, Inc.

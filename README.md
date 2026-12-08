@@ -35,3 +35,5 @@ wiring). The state shapes of the cookers are ported from
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+Anova and its logo are trademarks of Anova Applied Electronics, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Anova Applied Electronics, Inc.
